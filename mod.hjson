@@ -1,0 +1,8 @@
+name: "crunch"
+displayName: "Satisfying Break Sounds"
+subtitle: "Don't you just love them?"
+author: "Someone, probably"
+description: "Makes the sounds for breaking things more Crunchy."
+version: "1.0.0"
+minGameVersion: "147"
+hidden: true
